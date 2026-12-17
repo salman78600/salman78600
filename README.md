@@ -1,103 +1,88 @@
-<div align="center">
+# Senior Software Engineer | Flutter & Mobile Application Development
 
-# 👋 Hi, I'm Saad Salman
+I’m a software engineer with 6+ years of experience building mobile, web, and backend applications, specialising in Flutter and cross-platform mobile development.
 
-## 🚀 Senior Full Stack Software Engineer
+My primary focus is developing reliable iOS and Android applications, structuring maintainable codebases, integrating backend services, and delivering applications from development to production.
 
-*Building scalable web, mobile, backend, and AI-powered applications using modern JavaScript/TypeScript, Node.js and Flutter*
+I also work with Node.js, Python, and modern web technologies, with an interest in using AI tools to improve development workflows, problem-solving, and productivity.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saad107)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:imsalman5873@gmail.com)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/salman78600)
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/saad107) · [Email](mailto:imsalman5873@gmail.com)
 
 ---
 
-## 👨‍💻 About Me
+## Technical Expertise
 
-Senior Full Stack Software Engineer with 6+ years of experience building scalable, production-grade web and mobile applications.
+### Mobile Application Development
+- Flutter and Dart
+- iOS and Android development
+- BLoC, Cubit, and Riverpod
+- Clean Architecture and MVVM
+- Firebase and third-party integrations
+- REST API integration
+- Performance optimisation
+- App Store and Google Play deployment
 
-Specialized in JavaScript/Typescript, React, Node.js and Flutter, with expertise in designing and delivering full-stack systems including frontend applications, backend APIs, microservices, mobile apps, and cloud-based architectures.
+### Backend Development
+- Node.js and Python
+- REST API development
+- Backend services and integrations
+- Microservices
 
-Strong focus on clean architecture, scalability, performance, and maintainability, with practical experience using AI tools to enhance development speed, debugging, and system design quality.
+### Frontend Development
+- React and Angular
+- JavaScript and TypeScript
+- HTML and CSS
 
----
+### Databases
+- PostgreSQL, MySQL
+- MongoDB, Firebase
 
-## 💼 What I Do
+### Cloud & DevOps
+- AWS and Google Cloud
+- Docker and CI/CD
+- Git and GitHub Actions
 
-- 🌐 Full Stack Web Development (Frontend + Backend)
-- ⚙️ Design & build REST APIs and microservices with Node.js
-- 📱 Cross-platform mobile development using Flutter
-- 🧠 System architecture (Clean Architecture, MVC, MVVM)
-- 🤖 AI-assisted development and automation integration
-- 🚀 End-to-end product delivery from idea to production
+### AI Tools & Development
+- GitHub Copilot
+- OpenAI APIs
+- AI-assisted development and debugging
+- AI-powered features and API integrations
+- Development workflow automation
 
----
-
-## 🛠 Tech Stack
-
-### 💻 Languages & Core
-- JavaScript, TypeScript, Python, Dart
-
-### 🌐 Frontend
-- Angular, React, HTML5, CSS3
-
-### ⚙️ Backend
-- Node.js, REST APIs, Microservices
-
-### 📱 Mobile
-- Flutter (iOS & Android)
-
-### 🗄 Databases
-- PostgreSQL, MySQL, MongoDB, Firebase
-
-### ☁️ Cloud & DevOps
-- AWS, Google Cloud, Docker, CI/CD, Git, GitHub Actions
-
-### 🧠 AI / Productivity
-- OpenAI APIs, AI-assisted development, GitHub Copilot, automation workflows
-
-### 🏗 Architecture
-- Clean Architecture, MVC, MVVM, scalable system design
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=salman78600&theme=github-dark-blue&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salman78600&layout=compact&theme=github_dark&hide_border=true" width="48%" />
-
-</div>
+### Software Engineering
+- SOLID principles and design patterns
+- Application architecture and modular design
+- Testing and debugging
+- Code quality and maintainability
+- Performance optimisation
 
 ---
 
-## 🌍 Industry Experience
+## Engineering Approach
 
-- 💊 **HealthTech** – Telemedicine platforms, doctor booking systems
-- 🛒 **E-Commerce** – Scalable marketplaces and order management systems
-- 🎓 **EdTech** – LMS platforms, quizzes, learning systems
-- 🏠 **Real Estate** – Property listing & search platforms
-- 🖥️ **Enterprise Systems** – Dashboards, workflows, internal tools
+I focus on understanding requirements and choosing practical solutions that support long-term product development.
 
----
-
-## 🤝 Let's Connect
-
-I’m open to:
-- Senior Full Stack Engineering roles  
-- Backend / System Architecture opportunities  
-- Mobile + Web full-stack projects  
-- Freelance & consulting work  
-
-📩 Reach out via LinkedIn or Email — always open to discussing tech and opportunities.
+- Designing maintainable application architectures.
+- Building reusable and testable components.
+- Keeping business logic separate from presentation.
+- Integrating applications with backend systems and external services.
+- Improving performance, reliability, and code quality.
+- Managing development through testing and production release.
 
 ---
 
-<div align="center">
+## GitHub
 
-⭐ *Building scalable systems with clean architecture, performance, and AI-driven development*
+I use GitHub to maintain projects, explore technical approaches, and share practical implementations.
 
-</div>
+[Explore my repositories](https://github.com/salman78600)
+
+---
+
+## Let's Connect
+
+Open to senior mobile engineering opportunities, technical collaboration, and mobile application development projects.
+
+- **Email:** [imsalman5873@gmail.com](mailto:imsalman5873@gmail.com)
+- **LinkedIn:** [linkedin.com/in/saad107](https://www.linkedin.com/in/saad107)
+- **GitHub:** [github.com/salman78600](https://github.com/salman78600)
